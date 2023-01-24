@@ -4,11 +4,11 @@
 * Logged-in users are directed to a splash page with their direct messages on display. 
 * Logged-out users are directed to the login page in order to continue.
 
-# Subreddits
-* Logged-in users can create subreddits
-* Users have access to subreddits
-* Logged-in users can edit subreddits information if they own the server or have the correct authorization 
-* Logged-in users can delete subreddits if they are the owner of the subreddits
+# Communities
+* Logged-in users can create communities
+* Users have access to the all different communities
+* Logged-in users can edit a community's information if they own the server or have the correct authorization 
+* Logged-in users can delete a community if they are the owner of it
 
 # Posts
 * Users can view any post
