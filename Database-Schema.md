@@ -1,1 +1,1 @@
-![Screen Shot 2023-01-23 at 9 42 15 PM](https://user-images.githubusercontent.com/108902619/214221068-87f0a4fd-1411-47bf-ace9-269a3ecd4df3.png)
+![Screen Shot 2023-01-24 at 11 30 32 AM](https://user-images.githubusercontent.com/108902619/214390573-ab2eb485-42de-4cbf-a1ea-029b5da7bd2d.png)
