@@ -16,8 +16,10 @@
 * Logged-in users can edit a post if they are the creator of the post.
 * Logged-in users can delete a post if they are the creator of the post.
 
-#Bonus Features
+# Bonus Features
+
 # Comments
 * Users can view the comments of a post
-#Upvotes/Downvotes
+
+# Upvotes/Downvotes
 * Users can view the popularity of a post
